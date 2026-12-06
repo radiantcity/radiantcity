@@ -35,7 +35,9 @@
 <a href="https://github.com/youryummyyummymetalhead"><em><sub>salt 𖹭</sub></em></a>ㅤ
 <a href="https://github.com/Ra1ndt"><em><sub>rain 𖹭</sub></em></a>ㅤ
 <a href="https://github.com/newestalbum"><em><sub>jules 𖹭</sub></em></a>ㅤ
-<a href="https://github.com/EternalFates"><em><sub>sal 𖹭</sub></em></a>ㅤ</p>
+<a href="https://github.com/EternalFates"><em><sub>sal 𖹭</sub></em></a>ㅤ
+<a href="https://github.com/fleshsomnia"><em><sub>sirgil 𖹭</sub></em></a>
+</p>
 
 </details>
 </div>
